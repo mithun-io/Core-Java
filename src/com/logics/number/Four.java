@@ -30,3 +30,10 @@ public class Four {
         B2I();
     }
 }
+
+/*
+Output:
+
+Binary is 1010
+Integer is 10
+ */

@@ -14,3 +14,9 @@ public class Two {
         check(2028);
     }
 }
+
+/*
+Output:
+
+2028 is a leap year
+ */

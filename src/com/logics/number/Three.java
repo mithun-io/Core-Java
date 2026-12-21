@@ -11,3 +11,9 @@ public class Three {
         System.out.println(count);
     }
 }
+
+/*
+Output:
+
+6
+ */
