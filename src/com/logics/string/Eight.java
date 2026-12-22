@@ -34,3 +34,10 @@ public class Eight {
         palindromeWBF("Level");
     }
 }
+
+/*
+Output:
+
+Malayalam is a palindrome
+Level is a palindrome
+ */
