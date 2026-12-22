@@ -13,3 +13,9 @@ public class Ten {
         System.out.print(arr[arr.length - 1]);
     }
 }
+
+/*
+Output:
+
+hI how HI hoW aRE hOw Are yOU
+ */
